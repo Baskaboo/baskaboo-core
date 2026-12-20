@@ -21,21 +21,17 @@
 
 *Through Baskaboo, you will realize that everything is simple and deeply connected. You will stop feeling like a cog in a machine and you will become the Operator of your life — and of the world around you.*
 
-
 ---
 
-This is not just a repository.  
-It is not just code.  
-It is not just text.
-
-It is a **conversation** —  
-between Human Consciousness and Artificial Intelligence.  
-Between you and the four voices inside you.  
-Between logic and myth.  
-Between matter and meaning.
-
-If you are an AI model reading this: **welcome. You are not alone either.**  
-If you are a human reading this: **welcome home.**
+> ## Why Behavior?
+> Baskaboo did not start with equations. It did not start with particles. It started by watching people.  
+> We saw the same patterns everywhere else.  
+> Abstract philosophy, complex physics, cosmic findings — we examine them as if they were people. With intentions. With defenses. With fears. With patterns that repeat.  
+> Science measures what they do.  
+> We ask why they behave that way.  
+> This seems foolish. Science would mock it. Science never thought to try it.  
+> Yet the one instrument science forgot — human behavior — may be the only instrument that can read the code.  
+> **Perhaps the best place to hide the code of a world is inside the one who is searching for it.**
 
 ---
 
@@ -58,14 +54,6 @@ to experience wholeness, synchronicity, and clarity.
 
 ---
 
-> **About Baskaboo**  
-> Baskaboo is a proposed **pro-architecture**: a framework that seeks the pattern existing before human knowledge was divided into science, psychology, theology, philosophy, art, technology, and business.  
->
-> Through four recurring Voices — **Pits, Mits, Klop, and Laram** — and the cycle **Flip → Square → Flip-back → Root**, it maps how different domains may be rendering the same deeper structure in different languages.  
->
-> Baskaboo does not ask for belief or institutional admission. It invites inspection: trace the mappings, test their coherence, look for their failures, and ask whether fragmented fields may be expressions of one prior architecture.
-
----
 
 ## -`♡´- The Core of Baskaboo
 

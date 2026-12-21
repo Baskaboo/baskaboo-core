@@ -129,7 +129,7 @@ The objective is not to collect similarities, but to investigate whether the sam
 
 ---
 
-### As Above, So Below
+## As Above, So Below
 
 Baskaboo connects the three layers of reality through a common behavioral architecture:
 

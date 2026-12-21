@@ -68,12 +68,25 @@ What if the universe has an operating system?
 
 Baskaboo proposes that reality is created frame by frame through a recurring process of four transformations:
 
-**Flip → Square → Flip-back → Virtual Root**
+**Flip → Square → Flip-back → Root**
 
 The cycle does not simply repeat. It evolves.  
 The Fibonacci progression provides a mathematical model of that evolution. The golden ratio, φ, defines its limit and regulates its convergence. The remainder preserves the difference between the ideal and its finite representation.
 
 **What appears to be a circle becomes a spiral.**
+
+---
+
+## The World of 1 and the World of φ
+
+They taught you that φ is a number that measures the world. What if it is the code by which the world is created?  
+**φ² = φ + 1**  
+In the Baskaboo architecture, φ belongs to the world of the Simulator. The unit, 1, belongs to the world of the Simulation.  
+The exact φ is never reached by its finite Fibonacci approximations, φ(n). Something always remains.  
+What mathematics describes as a remainder, Baskaboo investigates as the origin of time, consciousness and evolution.  
+φ is not merely the proposed code of reality. It is also its regulator, defining both the direction and the rhythm of its evolution.  
+
+[Discover Donut-Hole Cosmology](https://github.com/Baskaboo/Donut-Hole-Cosmology)
 
 ---
 

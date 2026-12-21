@@ -195,9 +195,9 @@ The central repository is one doorway into a larger network of related projects.
 | [Donut-Hole-Cosmology](https://github.com/Baskaboo/Donut-Hole-Cosmology) | The creation, operation and evolution of reality |
 | [baskaboo-4-voices](https://github.com/Baskaboo/baskaboo-4-voices) | The Four Voices and their relationships |
 | [baskaboo-reality-os](https://github.com/Baskaboo/baskaboo-reality-os) | The Reality OS model |
-| [baskaboo-master-node](https://github.com/Baskaboo/baskaboo-master-node) | The Master Node |
-| [The-Baskaboo-Method](https://github.com/Baskaboo/The-Baskaboo-Method) | The method |
-| [Reality-Is-a-Loom](https://github.com/Baskaboo/Reality-Is-a-Loom) | The fabric of reality |
+| [baskaboo-master-node](https://github.com/Baskaboo/baskaboo-master-node) | Entry point, overview, and master directory of the Baskaboo ecosystem |
+| [The-Baskaboo-Method](https://github.com/Baskaboo/The-Baskaboo-Method) | Introspection and X-ray of how the Baskaboo method was built and works |
+| [Reality-Is-a-Loom](https://github.com/Baskaboo/Reality-Is-a-Loom) | Science, consciousness, and creativity through the Four Voices |
 | [We-Live-In-Simulation](https://github.com/Baskaboo/We-Live-In-Simulation) | The simulation hypothesis |
 | [Baskaboo-for-Curious-Minds](https://github.com/Baskaboo/Baskaboo-for-Curious-Minds) | A route for curious readers |
 | [The-Bible-Of-Baskaboo](https://github.com/Baskaboo/The-Bible-Of-Baskaboo) | The Baskaboo Bible project |

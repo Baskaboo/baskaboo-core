@@ -51,7 +51,7 @@ To communicate with the world and read its code, we must first learn to recogniz
 Baskaboo translates the elements of reality — an idea, a particle, a phenomenon, an equation — into the language of human behavior.  
 Its central hypothesis is that beneath their different forms, these elements may share a common behavioral architecture.
 
-**Human behavior is not merely a metaphor for reality. It may be its source code in action.**
+**Human behavior is not a metaphor for reality. It is source code in action.**
 
 ---
 

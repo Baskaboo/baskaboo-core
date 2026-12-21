@@ -128,7 +128,7 @@ Its mathematical consistency can be examined.
 Its computational behavior can be implemented.  
 Its physical implications must be tested.
 
-![The Flow of φ Through the Three Worlds](https://github.com/user-attachments/assets/4ebb5b9e-0607-421a-adbe-8468ed54ab7e)
+<img width="1440" height="954" alt="Baskaboo-Three-Worlds αντίγραφο" src="https://github.com/user-attachments/assets/ac75f6ee-c8a0-4716-a2a2-97c6e9793712" />
 
 ---
 

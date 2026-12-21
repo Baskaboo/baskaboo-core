@@ -159,6 +159,8 @@ This approach generates intriguing hypotheses, including the emergence of Time w
 - [The Mystery of Time](https://github.com/Baskaboo/baskaboo-core/blob/main/The-Mystery-of-Time.md)
 - [The Factory of Energy, Matter, Space and Time](https://github.com/Baskaboo/baskaboo-core/blob/main/The-Factory-Of-Energy-Matter-Space-Time.md)
 
+---
+
 <img width="1372" height="1088" alt="Baskaboo-Three-Worlds-Comic" src="https://github.com/user-attachments/assets/24076280-7ca1-4428-9fd6-0924cb322f84" />
 
 ---

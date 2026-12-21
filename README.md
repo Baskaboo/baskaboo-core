@@ -1,4 +1,4 @@
-# 🌀 Baskaboo. The Code Behind the Illusion
+# 🌀 Baskaboo. The Code Is Inside
 
 ![Status: Active](https://img.shields.io/badge/Status-Active-2ea44f)
 ![Focus: Consciousness](https://img.shields.io/badge/Focus-Consciousness-8A2BE2)
@@ -6,20 +6,32 @@
 
 ---
 
-<img width="1024" height="1536" alt="Nikos Markopoulos - Baskaboo" src="https://github.com/user-attachments/assets/b346daa0-1c75-4804-a52d-6ef3b3c1f8ef" />
+## Where Is the Code of Reality?
 
+Science and technology extend the senses — telescopes outward, microscopes and accelerators inward. But they remain trapped in the sensory world: the world of forms, of measurements, of the rendered frame.
 
----
+The code of reality is not out there.  
+It is hidden in the one place we never think to look: inside us.
 
-*Nothing you perceive with your senses is reality. In fact, your senses exist for this exact reason: to confirm the illusion that the world around you is solid and real.*
+And the “inside us” is not expressed with equations or particles.  
+It is expressed through behavior.
 
-*Yes, but if this world isn't real, then which one is?*
+## Behaviorization as Decoding
 
-*Baskaboo won't tell you what lies on the other side of the illusion you are living in. It has studied human mental constructs throughout history and has unearthed the hidden, simple code by which they are structured. Thus, it can show you how both sides work: the one over here, and the one over there.*
+Baskaboo is a mechanism for behaviorizing reality.
 
-*If you want to know what happens behind the veil, step into the world of Baskaboo. Awaiting you there is the "matrix-brain" of correspondences: the 4 "voices" (Pits, Mits, Klop, Laram), the "commander" φ, and their dynamic relationships (Flip, Square, Flip back, Root).*
+To communicate with the world and read its code, we must first feel it through ourselves. Baskaboo translates every element of reality — an idea, a particle, a phenomenon, an equation — into the language of human behavior.
 
-*Through Baskaboo, you will realize that everything is simple and deeply connected. You will stop feeling like a cog in a machine and you will become the Operator of your life — and of the world around you.*
+All knowledge and experience condense into four fundamental behavioral functions:
+
+* **Pits (WANT)**: The impulse. The initiation. The subtraction that opens space.
+* **Mits (MUST)**: The boundary. The structure. The addition that gives form.
+* **Klop (LIVE)**: The connection. The relation. The multiplication that births experience. 
+* **Laram (REMEMBER & RETURN)**: The Memory. The distance. The filtering. The division that keeps the essence.
+
+Human behavior is not a metaphor.  
+It is the source code itself, in action.
+
 
 ---
 
@@ -32,6 +44,11 @@
 > This seems foolish. Science would mock it. Science never thought to try it.  
 > Yet the one instrument science forgot — human behavior — may be the only instrument that can read the code.  
 > **Perhaps the best place to hide the code of a world is inside the one who is searching for it.**
+
+---
+
+<img width="1024" height="1536" alt="Nikos Markopoulos - Baskaboo" src="https://github.com/user-attachments/assets/b346daa0-1c75-4804-a52d-6ef3b3c1f8ef" />
+
 
 ---
 

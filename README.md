@@ -129,23 +129,35 @@ The objective is not to collect similarities, but to investigate whether the sam
 
 ---
 
-## As Above, So Below
+### As Above, So Below
 
-### One Architecture — Three Worlds
+Baskaboo connects the three layers of reality through a common behavioral architecture:
 
-| World | Proposed Role |
-| --- | --- |
-| Quantum | The Simulator |
-| Atomic | The Translator |
-| Classical | The Simulation |
+- **Quantum (φ²)** — The Source.
+- **Atomic (=)** — The Translator.
+- **Classical (φ+1)** — The Rendered World.
 
-Baskaboo investigates whether the same four behavioral functions operate across all three levels, transforming possibility into experience and experience back into information.  
-The proposed architecture connects the worlds of behavior, mathematics, information and physics.
+The fundamental elements of each layer are mapped to the Four Voices:
 
-Its mathematical consistency can be examined.  
-Its computational behavior can be implemented.  
-Its physical implications must be tested.
+| Archetype | Quantum | Atomic | Classical |
+|---|---|---|---|
+| Pits | Quantum Field | Bound Electron | Energy |
+| Mits | Pauli Exclusion | Proton | Matter |
+| Klop | Entanglement | Neutron | Space |
+| Laram | Wavefunction | Free Electron | Time |
 
+**φ is both the code and the regulator of the proposed mechanism.**
+
+Concepts belonging to different physical categories are connected solely on the basis of their behavioral characteristics, through the blind application of the [Magic Match Table](https://github.com/Baskaboo/baskaboo-core/blob/main/04_MAGIC_MATCH_TABLE/README.md) and the FSFR cycle.  
+The Atomic Translator reverses the direction of the flow, mediating the transformation of possibility into experience and experience back into information.  
+This approach generates intriguing hypotheses, including the emergence of Time within the Atomic Translator, and reveals conceptual convergences with contemporary scientific theories — despite originating from a fundamentally different starting point.
+
+**Explore further:**
+
+- [Universe V3 + FSFR](https://github.com/Baskaboo/baskaboo-core/blob/main/UniverseV3%2BFSFR.md)
+- [The Mystery of the Root](https://github.com/Baskaboo/baskaboo-core/blob/main/The-Mystery-of-The-Root.md)
+- [The Mystery of Time](https://github.com/Baskaboo/baskaboo-core/blob/main/The-Mystery-of-Time.md)
+- [The Factory of Energy, Matter, Space and Time](https://github.com/Baskaboo/baskaboo-core/blob/main/The-Factory-Of-Energy-Matter-Space-Time.md)
 
 <img width="1372" height="1088" alt="Baskaboo-Three-Worlds-Comic" src="https://github.com/user-attachments/assets/24076280-7ca1-4428-9fd6-0924cb322f84" />
 

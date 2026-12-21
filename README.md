@@ -20,7 +20,7 @@ Then again... **isn't that exact price the only real reason to play?**
 
 ---
 
-## The Other Way to Read Reality
+## Reading the Manual Backwards
 
 Baskaboo does not discover new pieces of the world. Science already does that.  
 Baskaboo rearranges the pieces we already have — and something completely new appears, without adding a single thing.  
@@ -37,12 +37,12 @@ And equations that once belonged to the simulation begin to read like the recipe
 
 ---
 
-## Where Is the Code of Reality?
+## Where Is the Code Hidden?
 
-Science and technology extend the senses — telescopes outward, microscopes and accelerators inward. But they remain within the world of sensory experience: the world of forms, of measurements, of the rendered frame.  
-What if the code of reality is not out there?  
-What if it is hidden in the one place we rarely think to look: inside us?  
-And what if this code is not expressed primarily through equations or particles, but through behavior?
+Science and technology extend the senses — telescopes outward, microscopes and accelerators inward. But they remain within the world of sensory experience: the world of forms, of measurements, of the rendered frame.
+What if the code of reality is not out there?
+What if it is hidden in the one place we rarely think to look: inside us?
+And that code is expressed not primarily through equations or particles, but through behavior.
 
 ## Behaviorization as Decoding
 
@@ -107,9 +107,8 @@ What mathematics describes as a remainder, Baskaboo investigates as the origin o
 
 ## The Table First, Then the World
 
-Baskaboo did not begin with mathematics or physics. It began with behavior.  
-Across philosophy, psychology, religion, mythology, business, art and science, Baskaboo identified recurring behavioral correspondences and organized them into the Magic Match Table.  
-The Four Voices acquired their identities through these correspondences. Their relationships became operators. Their transformations became a proposed mechanism.
+Baskaboo did not begin with mathematics or physics. It began with behavior.
+By reading those domains vertically in the Magic Match Table, the Four Voices acquired their identities. Their relationships became operators. Their transformations became a proposed mechanism.
 
 ### The Method
 

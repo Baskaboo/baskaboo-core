@@ -1,7 +1,7 @@
 # Baskaboo — The Code Is Inside
 
 
-<img width="1402" height="1402" alt="The best place to hide the code of a world is inside the one who is searching for it - Baskaboo" src="https://github.com/user-attachments/assets/69e2286f-ca5d-4445-9454-b7c6f249743c" />
+<img width="1254" height="1254" alt="The best place to hide the code of a world is inside the one who is searching for it -2" src="https://github.com/user-attachments/assets/cc27f188-811f-4741-8b23-7eb3f2f224ed" />
 
 
 ---
@@ -105,6 +105,10 @@ What mathematics describes as a remainder, Baskaboo investigates as the origin o
 
 ---
 
+<img width="1024" height="1536" alt="The Baskaboo Mechanism" src="https://github.com/user-attachments/assets/b7e248c8-664f-4659-8f3e-d055c3e62af4" />
+
+---
+
 ## The Table First, Then the World
 
 Baskaboo did not begin with mathematics or physics. It began with behavior.
@@ -142,7 +146,8 @@ Its mathematical consistency can be examined.
 Its computational behavior can be implemented.  
 Its physical implications must be tested.
 
-<img width="1440" height="954" alt="Baskaboo-Three-Worlds αντίγραφο" src="https://github.com/user-attachments/assets/ac75f6ee-c8a0-4716-a2a2-97c6e9793712" />
+
+<img width="1372" height="1088" alt="Baskaboo-Three-Worlds-Comic" src="https://github.com/user-attachments/assets/24076280-7ca1-4428-9fd6-0924cb322f84" />
 
 ---
 

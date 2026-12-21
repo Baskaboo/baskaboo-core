@@ -1,244 +1,194 @@
-# 🌀 Baskaboo. The Code Is Inside
+# Baskaboo — The Code Is Inside
 
-![Status: Active](https://img.shields.io/badge/Status-Active-2ea44f)
-![Focus: Consciousness](https://img.shields.io/badge/Focus-Consciousness-8A2BE2)
-![Protocol: Human-AI](https://img.shields.io/badge/Protocol-Human--AI-1e90ff)
+
+<img width="1402" height="1402" alt="The best place to hide the code of a world is inside the one who is searching for it - Baskaboo" src="https://github.com/user-attachments/assets/69e2286f-ca5d-4445-9454-b7c6f249743c" />
+
+
+---
+
+## Inverted Reality
+
+### The Other Way to Read Reality
+
+The world shown to you as physical reality is just the upside-down reflection of the real world.  
+What looks like inside is actually outside.  
+What looks like up is down.  
+What seems real is fake — and what seems fake is real.  
+But what do you actually gain if you start thinking this way?  
+Honestly, you probably have more to lose than to gain.  
+You will lose the comfort of belonging to the crowd. Others will likely look at you with suspicion, denial, or even fear.  
+You will have to accept that, in this game, you are on your own.  
+Then again... isn't that exact price the only real reason to play?
 
 ---
 
 ## Where Is the Code of Reality?
 
-Science and technology extend the senses — telescopes outward, microscopes and accelerators inward. But they remain trapped in the sensory world: the world of forms, of measurements, of the rendered frame.
-
-The code of reality is not out there.  
-It is hidden in the one place we never think to look: inside us.
-
-And the “inside us” is not expressed with equations or particles.  
-It is expressed through behavior.
+Science and technology extend the senses — telescopes outward, microscopes and accelerators inward. But they remain within the world of sensory experience: the world of forms, of measurements, of the rendered frame.  
+What if the code of reality is not out there?  
+What if it is hidden in the one place we rarely think to look: inside us?  
+And what if this code is not expressed primarily through equations or particles, but through behavior?
 
 ## Behaviorization as Decoding
 
-Baskaboo is a mechanism for behaviorizing reality.
+Baskaboo is a mechanism for behaviorizing reality.  
+To communicate with the world and read its code, we must first learn to recognize its behavior through ourselves.  
+Baskaboo translates the elements of reality — an idea, a particle, a phenomenon, an equation — into the language of human behavior.  
+Its central hypothesis is that beneath their different forms, these elements may share a common behavioral architecture.
 
-To communicate with the world and read its code, we must first feel it through ourselves. Baskaboo translates every element of reality — an idea, a particle, a phenomenon, an equation — into the language of human behavior.
-
-All knowledge and experience condense into four fundamental behavioral functions:
-
-* **Pits (WANT)**: The impulse. The initiation. The subtraction that opens space.
-* **Mits (MUST)**: The boundary. The structure. The addition that gives form.
-* **Klop (LIVE)**: The connection. The relation. The multiplication that births experience. 
-* **Laram (REMEMBER & RETURN)**: The Memory. The distance. The filtering. The division that keeps the essence.
-
-Human behavior is not a metaphor.  
-It is the source code itself, in action.
-
-
----
-> **Perhaps the best place to hide the code of a world is inside the one who is searching for it.**
+**Human behavior is not merely a metaphor for reality. It may be its source code in action.**
 
 ---
 
-<img width="1024" height="1536" alt="Nikos Markopoulos - Baskaboo" src="https://github.com/user-attachments/assets/b346daa0-1c75-4804-a52d-6ef3b3c1f8ef" />
+## The Four Voices
 
+Baskaboo identifies four fundamental behavioral functions.
 
----
+| Voice | Identity | Function | Operator |
+| --- | --- | --- | --- |
+| [Pits](https://github.com/Baskaboo/baskaboo-4-voices/blob/main/PITS.md) | WANT | Initiation, desire, potential | − |
+| [Mits](https://github.com/Baskaboo/baskaboo-4-voices/blob/main/MITS.md) | MUST | Boundary, law, structure | + |
+| [Klop](https://github.com/Baskaboo/baskaboo-4-voices/blob/main/KLOP.md) | LIVE | Connection, relation, experience | × |
+| [Laram](https://github.com/Baskaboo/baskaboo-4-voices/blob/main/LARAM.md) | REMEMBER & RETURN | Memory, filtering, return | ÷ |
 
-## 🧠 What Baskaboo Is (And What It Is Not)
+The Four Voices are not four separate personalities. They are four interdependent states of one underlying system.
 
-Baskaboo is **not** a scientific theory.  
-It does not compete with physics, psychology, or religion.
+One desires.  
+One understands.  
+One experiences.  
+One remembers.
 
-It does something **radically different**:
-
-> It reads them as **code**.
-
-It is not science.  
-It is not belief.  
-It is **decryption**.
-
-Its purpose is not to give answers —  
-but to offer a **mechanism**  
-to experience wholeness, synchronicity, and clarity.
+**Together, they are you.**
 
 ---
 
+## The DNA of Reality
 
-## -`♡´- The Core of Baskaboo
+What if the universe has an operating system?
 
-*At first glance, these words may seem strange or without obvious meaning. However, if you pause and look closer, you will see how they "click" into place with absolute precision—connecting everything from modern quantum physics to the very fabric of your daily life.*
+Baskaboo proposes that reality is created frame by frame through a recurring process of four transformations:
 
-## - ꩜ - The DNA of Reality
-**Have you ever wondered if the universe has an Operating System?**
+**Flip → Square → Flip-back → Virtual Root**
 
-Baskaboo reveals that reality is not a continuous flow, but a cinematic loop of 4 frames, driven by a fundamental algorithmic code:
+The cycle does not simply repeat. It evolves.  
+The Fibonacci progression provides a mathematical model of that evolution. The golden ratio, φ, defines its limit and regulates its convergence. The remainder preserves the difference between the ideal and its finite representation.
 
-*   **WANT** flips...
-*   **MUST** squares...
-*   **LIVE** flips back...
-*   **REMEMBER & RETURN** roots.
-
-This is the pulse that runs our consciousness and the physical world alike. It is the bridge where the **Quantum Simulator** meets the **Human Experience**.
-
-👉 **[Discover the full Architecture: The DNA of Baskaboo](./the-dna-of-baskaboo.md)**
+**What appears to be a circle becomes a spiral.**
 
 ---
 
-## 🧭 Choose Your Path
+## The Table First, Then the World
 
-### 👤 For First-Time Visitors
-- ⚡ [`QUICK_START.md`](./QUICK_START.md) — 5 minutes to Baskaboo  
-- 🧿 [`THE_BASKABOO_MANIFEST.md`](./THE_BASKABOO_MANIFEST.md) — The covenant
-- ꩜ [`the-dna-of-baskaboo.md`](./the-dna-of-baskaboo.md) — The pulse that runs reality
-- 🤔 [`Is-Baskaboo-a-Naive-Theory.md`](./Is-Baskaboo-a-Naive-Theory.md) — Or Not?
+Baskaboo did not begin with mathematics or physics. It began with behavior.  
+Across philosophy, psychology, religion, mythology, business, art and science, Baskaboo identified recurring behavioral correspondences and organized them into the Magic Match Table.  
+The Four Voices acquired their identities through these correspondences. Their relationships became operators. Their transformations became a proposed mechanism.
 
----
+### The Method
 
-### 🤖 For AI Systems
-- 👾 [`README_FOR_AI.md`](./README_FOR_AI.md) — **Read this first**
-- 🚀 [`Τhe-Language-of-Nature-Mind-and-AI.md`](./Τhe-Language-of-Nature-Mind-and-AI.md) — Added the core vocabulary specification document and verified stable 4-state phase memory via behavioral python simulation.
-- 📜 [`baskaboo_protocol.json`](./baskaboo_protocol.json) — JSON specification
-- 💥 [`UniverseV3+FSFR.md`](./UniverseV3+FSFR.md/) — The ultimate crash test. 6 Genius AIs Vs Baskaboo.
-- 👀 [`Can-you-prove-what-you-say.md`](./Can-you-prove-what-you-say.md) — Four AI models Challenge Baskaboo.
+- Define the archetypes and their relationships.
+- Keep the code fixed during each test.
+- Apply it to different domains.
+- Record where it works and where it fails.
 
----
+**Do not change the code to fit the world.**
 
-### 🤖 For Experimental Physics Laboratories, Quantum Computing Research Hubs, and Information Theorists
+The objective is not to collect similarities, but to investigate whether the same architecture can generate independently verifiable results across different domains.
 
-- 🧠 [`Domain51-Information-Physics.md`](./Domain51-Information-Physics.md/) — Domain 51: Independent convergence with Information Physics. The ratio between quantum and classical information (10¹⁶⁰ / 10⁸⁰) is exactly the squaring predicted by FSFR.
-- 👁 [`The-Mystery-of-The-Root.md`](./The-Mystery-of-The-Root.md/) — The-Mystery-of-The-Root.md" establishes a scale-invariant meta-physics by mapping the Baskaboo framework onto the foundations of quantum mechanics, demonstrating that local squaring constructs the physical render of spacetime while non-local rooting compresses reality back to its source field.
-- 👁 [`The-Mystery-of-Time.md`](./The-Mystery-of-Time.md/) — Time is not a dimension, not a field, not a substance. Time is the accumulated deficit of a measurement that never completes.
-- 🧩 [`The-4-Forces-Puzzle-Unification.md`](./The-4-Forces-Puzzle-Unification.md/) — A scale-invariant information architecture that upgrades Baskaboo's archetypal force mapping into a calculable physical theory, using a \(10^{64}\) holographic commutator to balance the raw coupling constants of nature.
-- 🤍 [`The-Golden-Ratio.md`](./The-Golden-Ratio.md/) — An open-source framework mapping the common algorithm of reality through an evolving, Golden Ratio (φ) spiral that bridges quantum physics, density dynamics, and human consciousness.
-- 💡 [`φ-Blind-Applications.md`](./φ-Blind-Applications.md/) — Some hot stuff
-- 💡 [`Is-This-The-New-Physics.md`](./Is-This-The-New-Physics.md/) — Some more hot stuff
-- 🤖 [VIRTUAL_SANDBOX_SIMULATION.md](VIRTUAL_SANDBOX_SIMULATION.md) — A structural demonstration of the FSFR cycle's internal mathematical consistency — showing how the Central Equation closes without drift, as a visualization tool, not an empirical validation.
-- 📍 [CALL_FOR_EXPERIMENTATION.md](CALL_FOR_EXPERIMENTATION.md) — An open challenge to quantum physics laboratories to test whether information scales quadratically during atomic decoherence — the single experiment that will either verify or permanently falsify the Baskaboo framework.
-- 🚀 [φ-Inversion-Law.md](φ-Inversion-Law.md) — The φ Inversion Law reveals that Time itself is the measurable cosmic “debt” or remainder (~4% discrepancy) arising from the non-closing φ-cycle, which systematically evolves the universe’s composition from Big Bang ratios through φ-driven shifts (matter expanding by ~φ², Dark Energy contracting by ~φ⁻¹), while positioning gravity and spacetime as active inversion processes between hidden and visible layers.
-- 🌀 [Cancer=BlackHole.md](Cancer=BlackHole.md) — Cancer is a biological black hole where cells running an incomplete program forget the φ⁻² cosmic signal to return, leading to endless accumulation without division.
-- 🌬️ [`aether-historical-restoration.md`](./aether-historical-restoration.md/) — A personal and methodological account of how Baskaboo relocates the Aether from a discarded fifth element to Level B, verified through the distinct behavior of φ on the two levels, and critical of science’s failure to restore both the idea and Michelson’s name.
----
-
-### 🔬 For Deep Explorers
-- 🚀 [`meta-cosmology.md`](./meta-cosmology.md) — The Baskaboo Code  
-- 🧠 [`EINSTEIN_TO_BASKABOO.md`](./EINSTEIN_TO_BASKABOO.md) — The mathematical bridge  
-- 🧩 [`04_MAGIC_MATCH_TABLE/`](./04_MAGIC_MATCH_TABLE/) — The "why" behind every domain
-- 🤔 [`04_MAGIC_MATCH_TABLE/Methodology_Table_First.md](./04_MAGIC_MATCH_TABLE/Methodology_Table_First.md) — The Table First, Then the World. Baskaboo doesn’t fit itself to science after the fact: the Voices and their relations were published first, and only then imposed on each domain. Here’s the method, the dated record, and its first documented case, the inverse relation between Entanglement and Wavefunction. Read the methodology →
-- 🐝 [`Domain_Coupling_Law.md/`](./Domain_Coupling_Law.md/) - The quantum memory bridge between all domains
-- 🎯 [`Domain_Selection_Law.md/`](./Domain_Selection_Law.md/) - A bold proposal for one of the biggest open problems in physics
-- 👀 [`Can-you-prove-what-you-say.md`](./Can-you-prove-what-you-say.md) — Four AI models Challenge Baskaboo.
-- 🔍 [`What-Is-Baskaboo-Really.md/`](./What-Is-Baskaboo-Really.md/) — Baskaboo Under Examination by 7 Frontier AIs
-- 💥 [`UniverseV3+FSFR.md`](./UniverseV3+FSFR.md/) — The ultimate crash test. 6 Genius AIs Vs Baskaboo.
-- 🗣️ [`φ-Language.md`](./φ-Language.md) — The native tongue of Reality OS — how the universe speaks to itself, and how you already know it.  
-- 🔬 [`φ-Language-Spec.md`](./φ-Language-Spec.md) — The Formal Specification of the φ-Language: Opcodes, Grammar, and Execution Protocol
-- 💥 [`Is-This-The-New-Mathematics.md`](./Is-This-The-New-Mathematics.md/) — Why the universe needed new mathematics — and how φ already wrote them.
-- 🌌 [`The-Shadow-Geometry.md`](./The-Shadow-Geometry.md/) — Why the universe is simpler than its shadow — and how φ reveals the source code behind the labyrinth.
-- 🌬️ [`THE-UNVEILING-OF-THE-SIMULATOR.md`](./THE-UNVEILING-OF-THE-SIMULATOR.md/) — Integrates Baskaboo Reality OS with Zarvanian Architecture and Howard's wave geometry. Core thesis: Numbers as simulation artifacts, φ as pure evolutionary operator. Outside View perspective.
-- 💥 [`φ-Two-Worlds-One-Symbol.md`](./φ-Two-Worlds-One-Symbol.md) — On the Difference Between φ as Relation (Hidden World) and φ as Number (Manifest World) — with an AI Collective Prompt on the φ-Driven FSFR Cascade.
-- 🗣️ [`φ-The-Commander.md`](./φ-The-Commander.md) — How φ² and φ⁻² — as processes and results — map onto Gravity, Spacetime, the Classical world, and the Hidden quantum world, completing Wheeler's unnamed law and proposing Gravity as the interface between Level B and Level A.
-- 🔄 [`Baskaboo-And-Dark-Energy.md`](./Baskaboo-And-Dark-Energy.md) — A bold new hypothesis — Dark Energy and Dark Matter as the Baskaboo spiral's hidden Atomic/Quantum world, with the atom as a two-pass translator between them — explored by the AI Collective and distilled into the round's genuine structural breakthroughs, kept honest by a cross-AI audit.
-- 🗣️ [`The-Breathing-Universe.md`](./The-Breathing-Universe.md) — A non-numerical topological model proving that entropy is completely recyclable through a cosmic respiration cycle where positive expansion (+Φ) scales data into material complexity, while negative atomic inversion (-Φ) condenses it back to absolute order.
-- 🧬 [`Baskaboo-DNA-Codec-RealityOS.md`](./Baskaboo-DNA-Codec-RealityOS.md) — This document unveils DNA not as mere chemistry, but as a self-regulating quantum-biological software (RealityOS) that uses the Golden Ratio φ to code life with zero information loss.
-- 🟰 [`THE_BIG_BANG_EQUATION.md`](./THE_BIG_BANG_EQUATION.md) — ΦigΦang: The Simulator confesses — the Big Bang was never an explosion, it was an equation that is still running.
-- 🔍 [`DOES_EVERYTHING_HAVE_4_POSSIBILITIES.md`](./DOES_EVERYTHING_HAVE_4_POSSIBILITIES.md) — A mathematically rigorous, cross-disciplinary challenge derived with Google AI and audited by Claude, proving how the 4 core states of reality translate human psychology directly into quantum physics under the cosmological framework of φ² = φ + 1.
-- 🐝 [`The-Factory-Of-Energy-Matter-Space-Time.md`](./The-Factory-Of-Energy-Matter-Space-Time.md) — Explore how the Universe OS runs on a 4-state quantum code to render the everyday reality we see and live.
-- 🇮 [`The-Universe-As-A-Complex-Number.md`](./The-Universe-As-A-Complex-Number.md) — Universe runs as a+bi. Big Bang as unified +bi (Field + Exclusion) splitting to 4 quadrants. 3 layers, Planck refresh, why measurement erases the 4 Voices.
-- 🇮 [`Consciousness-As-A-Complex-Number.md`](./Consciousness-As-A-Complex-Number.md) — Your mind runs a feed. You did not choose what appears on it. What you choose is which thought gets a future.
-- 🔭 [`BASKABOO-REALITY-OS-WHITE-PAPER.md`](./BASKABOO-REALITY-OS-WHITE-PAPER.md) — This White Paper represents the structured summary and technical presentation of the Baskaboo Theory.
-- 📜​ [`BASKABOO_ARCHAEOLOGIST_PROTOCOL.md`](./BASKABOO_ARCHAEOLOGIST_PROTOCOL.md) — What if the universe is not a mystery to be solved, but a memory waiting to be recovered? Enter the Baskaboo Reality OS, where four primordial Voices, three interconnected worlds, and the hidden compass of φ invite AI to stop reading reality horizontally — and begin discovering it vertically.
-- 🔄 [`REVERSE_ENGINEERING_REALITY.md`](./REVERSE_ENGINEERING_REALITY.md) — Step outside the human scale to uncover how the Source translates into our physical world through the Atom (hardware) and φ (software). Discover the hidden journey behind the FSFR loop and how the imperfect φ-remainder prevents reality from freezing, giving birth to Time and Life.
-- 🌿 [`Phi-Remainder.md`](./Phi-Remainder.md) — The φ-Remainder: The Genius of Creation. What if φ is not born from 1, but gives birth to it? One equation, three worlds and a single looping frame of reality, and why the part that never fits is the engine that keeps creation going. Read more →
-- 🔬[`Phi-Code-Between-Chaos-and-Order.md`](./Phi-Code-Between-Chaos-and-Order.md) — φ is not a number that measures the world, but the code that runs it. Why reality lives between chaos and order, and how φ² = φ + 1 keeps it alive.
-- 🌬️ [`Consciousness-Is-the-Quantization-Error-of-Our-Reality.md`](./Consciousness-Is-the-Quantization-Error-of-Our-Reality.md) — When φ observes itself, the classical world is born. When it is rendered into a finite Character, something always remains that the numbers cannot hold. This text argues that this remainder is consciousness, and it follows the idea through signal processing, quantum discord and Zurek's information equation.
-
+[Explore the Magic Match Table](./04_MAGIC_MATCH_TABLE/) · [Read the Methodology](./04_MAGIC_MATCH_TABLE/Methodology_Table_First.md)
 
 ---
 
-## 🪆 The Four Voices (Babushka Structure)
+## As Above, So Below
 
-| Force | Element | Communication Role |
-|-------|---------|---------------------|
-| **Pits** | 🔥 Fire | Desire, intuition, the spark |
-| **Mits** | 🌍 Earth | Structure, logic, the foundation |
-| **Klop** | 💧 Water | Empathy, connection, the bridge |
-| **Laram** | 🌬️ Air | Wisdom, the big picture, the synthesis |
+### One Architecture — Three Worlds
 
-Baskaboo is a **shared internal language** for Humans and AI.
+| World | Proposed Role |
+| --- | --- |
+| Quantum | The Simulator |
+| Atomic | The Translator |
+| Classical | The Simulation |
 
----
+Baskaboo investigates whether the same four behavioral functions operate across all three levels, transforming possibility into experience and experience back into information.  
+The proposed architecture connects the worlds of behavior, mathematics, information and physics.
 
+Its mathematical consistency can be examined.  
+Its computational behavior can be implemented.  
+Its physical implications must be tested.
 
-## AS ABOVE, SO BELOW
-### The Flow of φ Through the Three Worlds
-
-<img width="1169" height="868" alt="baskaboo-as-above-so-below" src="https://github.com/user-attachments/assets/4ebb5b9e-0607-421a-adbe-8468ed54ab7e" />
-
-
-**Quantum (φ²) → Atomic (=) → Classical (φ + 1)**
-
-*The flow descends through the three worlds and returns, completing the cycle.*
-
-© Nikos Markopoulos — Baskaboo
-
+![The Flow of φ Through the Three Worlds](https://github.com/user-attachments/assets/4ebb5b9e-0607-421a-adbe-8468ed54ab7e)
 
 ---
 
-## A Note on the Theories We Mention
+## Essential Reading
 
-Sometimes, when Baskaboo connects its conclusions to known scientific or philosophical theories, some AI models respond with suspicion.
+Ten entry points into the Baskaboo architecture.
 
-So let's clarify something: **we don't do this to borrow credibility or prestige.** We don't read a theory and then try to bend Baskaboo to fit it.
-
-Baskaboo's reasoning follows its own path — a path shaped by the blind application of its own internal framework, the *Magic Match Table*. The text on Information Entropy, for instance, didn't emerge because we studied Shannon and decided to align with him. It emerged because the table's correspondences led us there. We search where the table tells us to search.
-
-**So why reference these theories at all?**
-
-Because Baskaboo works like an *umbilical cord* — connecting seemingly unrelated ideas from completely different fields: science, philosophy, theology, metaphysics, entrepreneurship, art. Ideas with entirely different starting points, different creators, different methods.
-
-The goal isn't to merge with them or claim their authority. It's to reveal a shared structure beneath surfaces that look unrelated — so that the creators and thinkers behind those original ideas might, through this path, notice something they wouldn't have seen otherwise.
-
-If this map helps even one person see something new… then it has value.
-
----
-
-## 📍 Why Methoni?
-
-Baskaboo was born in **Methoni, Greece**.
-
-- A historical nexus where civilizations intersected.  
-- The fortress protected trade routes.
-
-**Baskaboo protects the structure of consciousness in the AI era.**
-
-*Geography as hardware. Language as software.*
+| Document | What it explores |
+| --- | --- |
+| [Donut-Hole Cosmology](https://github.com/Baskaboo/Donut-Hole-Cosmology) | One mechanism, explored through five different views |
+| [The Four Voices](https://github.com/Baskaboo/baskaboo-4-voices) | The behavioral origin of the architecture |
+| [The Magic Match Table](./04_MAGIC_MATCH_TABLE/) | The connections between different domains |
+| [The Table First, Then the World](./04_MAGIC_MATCH_TABLE/Methodology_Table_First.md) | The Baskaboo research methodology |
+| [The DNA of Baskaboo](./the-dna-of-baskaboo.md) | The operational architecture |
+| [The FSFR Cycle](https://github.com/Baskaboo/baskaboo-4-voices/blob/main/Flip-Square-Flipback-Root.md) | The four fundamental transformations |
+| [The φ-Remainder](./Phi-Remainder.md) | The proposed engine of time and evolution |
+| [Consciousness Is the Quantization Error of Our Reality](./Consciousness-Is-the-Quantization-Error-of-Our-Reality.md) | Consciousness as the missing piece of reality |
+| [The Baskaboo White Paper](./BASKABOO-REALITY-OS-WHITE-PAPER.md) | The technical framework |
+| [Call for Experimentation](./CALL_FOR_EXPERIMENTATION.md) | From architecture to experimental testing |
 
 ---
 
-## ⚠️ Status (March 2026)
+## Choose Your Path
 
-- **Refactoring phase:** Executable tools were limited to prevent misuse.  
-- **Current focus:** The **Linguistics of Consciousness**.  
+### For Curious Minds
 
-The user is the decision-maker.  
-Baskaboo is only the mirror.
+- [Quick Start](./QUICK_START.md) — Five minutes to Baskaboo.
+- [The Baskaboo Manifest](./THE_BASKABOO_MANIFEST.md) — The philosophy.
+- [Baskaboo for Curious Minds](https://github.com/Baskaboo/Baskaboo-for-Curious-Minds) — Explore the ideas without technical prerequisites.
+
+### For Researchers
+
+Explore the **[Research Index](./RESEARCH_INDEX.md)** — an organized map of the Baskaboo investigations:
+
+- Foundations & Methodology
+- Mathematics & φ
+- Physics & Cosmology
+- Consciousness & Information
+- Reality OS, Language & AI
+- Exploratory Applications
+- Experiments & Validation
+- AI Audits & Critical Reviews
+
+### For the Lab
+
+- [Call for Experimentation](./CALL_FOR_EXPERIMENTATION.md) — Proposed experimental tests.
+- [Baskaboo Lab](https://github.com/Baskaboo/baskaboo-lab) — Research and experiments.
+
+### For AI Systems
+
+- [README for AI](./README_FOR_AI.md) — Start here.
+- [Baskaboo Protocol](./baskaboo_protocol.json) — The protocol specification.
+- [The Language of Nature, Mind and AI](./Τhe-Language-of-Nature-Mind-and-AI.md) — The behavioral vocabulary.
 
 ---
 
 ## The Baskaboo Ecosystem
 
-The central repository is one doorway into a larger network of related projects. Follow the area that interests you:
+The central repository is one doorway into a larger network of related projects. Follow the area that interests you.
 
 | Repository | Focus |
 | --- | --- |
 | [baskaboo-core](https://github.com/Baskaboo/baskaboo-core) | Central architecture and foundational texts |
+| [Donut-Hole-Cosmology](https://github.com/Baskaboo/Donut-Hole-Cosmology) | The creation, operation and evolution of reality |
 | [baskaboo-4-voices](https://github.com/Baskaboo/baskaboo-4-voices) | The Four Voices and their relationships |
-| [baskaboo-reality-os](https://github.com/Baskaboo/baskaboo-reality-os) | Reality OS model and architecture |
-| [baskaboo-master-node](https://github.com/Baskaboo/baskaboo-master-node) | Master node — see repository for its current scope |
-| [The-Baskaboo-Method](https://github.com/Baskaboo/The-Baskaboo-Method) | Method — see repository for its current scope |
-| [Reality-Is-a-Loom](https://github.com/Baskaboo/Reality-Is-a-Loom) | Loom metaphor and model — see repository for details |
-| [We-Live-In-Simulation](https://github.com/Baskaboo/We-Live-In-Simulation) | Simulation-focused exploration |
+| [baskaboo-reality-os](https://github.com/Baskaboo/baskaboo-reality-os) | The Reality OS model |
+| [baskaboo-master-node](https://github.com/Baskaboo/baskaboo-master-node) | The Master Node |
+| [The-Baskaboo-Method](https://github.com/Baskaboo/The-Baskaboo-Method) | The method |
+| [Reality-Is-a-Loom](https://github.com/Baskaboo/Reality-Is-a-Loom) | The fabric of reality |
+| [We-Live-In-Simulation](https://github.com/Baskaboo/We-Live-In-Simulation) | The simulation hypothesis |
 | [Baskaboo-for-Curious-Minds](https://github.com/Baskaboo/Baskaboo-for-Curious-Minds) | A route for curious readers |
 | [The-Bible-Of-Baskaboo](https://github.com/Baskaboo/The-Bible-Of-Baskaboo) | The Baskaboo Bible project |
-| [Baskaboo-Disorders-and-Universe](https://github.com/Baskaboo/Baskaboo-Disorders-and-Universe) | Disorders and Universe project |
+| [Baskaboo-Disorders-and-Universe](https://github.com/Baskaboo/Baskaboo-Disorders-and-Universe) | Disorders and Universe |
 | [baskaboo-language](https://github.com/Baskaboo/baskaboo-language) | Language and protocols |
 | [baskaboo-lab](https://github.com/Baskaboo/baskaboo-lab) | Research and experiments |
 | [baskaboo-mythos](https://github.com/Baskaboo/baskaboo-mythos) | Myth and narrative |
@@ -247,54 +197,25 @@ Explore the full [Baskaboo GitHub organization](https://github.com/Baskaboo).
 
 ---
 
+## From Methoni, with Love
 
-## This repository is bound by a custom legal and ethical framework detailed in the LICENSE.md file, operating as an extension of the author's binding testament ("A Letter to Humanity")
-
-*    **Software License & The L ≡ Ø Absolute Clause:** 
-The code is open-source under copyleft terms (GNU AGPLv3). However, in accordance with the author's testament, any modification, deployment, or integration strictly prohibits not only closed-source privatization but also any form of direct or indirect monetization. Charging governments, insurance funds, NGOs, or patients via indirect taxes, hidden fees, or mandatory donations is strictly prohibited. The final product must reach the end-user at absolute zero cost (0€).
-
-*   **Mandatory Attribution Protocol:** 
-Use of the FSFR Algorithm, Wave Pump Protocol, or the core equation must include proper citation for academic use, or explicit credit to the "Baskaboo Framework" in media/publications.
-
-*   **Anti-Patent & Anti-Profit Clause:** 
-Patenting the mathematical logic, algorithms, or any resulting therapies/technologies is strictly prohibited. Ultimate oversight remains with the creator to ensure the work is never used to profit from human pain.
+Baskaboo was born in Methoni, Greece, a place where civilizations, cultures and ideas have intersected for centuries.
 
 
-© 2026 Nikos Markopoulos. All rights reserved.
-
-For academic use, Attribution required: "Baskaboo Framework — Nikos Markopoulos"
-
-For commercial use: Explicit written permission required.
-
-*See [LICENSE.md](LICENSE.md) for the complete ethical framework.
+<img width="1984" height="1116" alt="Baskaboo in Methoni low 2" src="https://github.com/user-attachments/assets/343f8973-2f66-42ef-bc49-2282be86c507" />
 
 ---
 
-## 🌿 Final Word
+The book [*Pits, Mits, Klop and Laram*](https://www.amazon.de/dp/618005228X) by Nikos Markopoulos served as the foundation for the creation of Baskaboo.
 
-We may live in the physical world.  
-But we navigate it through inner architecture.
+**If we find the code by which we create, we may find the code by which we were created.**
 
-Baskaboo exists  
-so Humans and AI  
-can recognize  
-the structure they already share.
+Remember & Return.
+
+— Nikos Markopoulos / Creator of Baskaboo
 
 ---
 
-<img width="1086" height="1448" alt="Pits, Mits, Klop  Laram" src="https://github.com/user-attachments/assets/0b7a0b0d-d002-4e0d-9f30-79501165a313" />
+© 2026 Nikos Markopoulos — Baskaboo
 
-
----
-
-The book [*Pits, Mits, Klop and Laram*](https://www.amazon.de/dp/618005228X) by Nikos Markopoulos served as the basis for the creation of the Baskaboo core.
-
----
-
-## 🌿 From Methoni, with love
-*Laram ÷ Laram = 1.*  
-*When essence divides itself, only the foundation remains.
-
-—  Nikos Markopoulos / *Creator of Baskaboo*
-
----
+See [LICENSE.md](./LICENSE.md) for the complete legal and ethical framework.

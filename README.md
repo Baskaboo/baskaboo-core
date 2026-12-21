@@ -8,8 +8,6 @@
 
 ## Inverted Reality
 
-### The Other Way to Read Reality
-
 The world shown to you as physical reality is just the upside-down reflection of the real world.  
 What looks like inside is actually outside.  
 What looks like up is down.  
@@ -18,7 +16,24 @@ But what do you actually gain if you start thinking this way?
 Honestly, you probably have more to lose than to gain.  
 You will lose the comfort of belonging to the crowd. Others will likely look at you with suspicion, denial, or even fear.  
 You will have to accept that, in this game, you are on your own.  
-Then again... isn't that exact price the only real reason to play?
+Then again... **isn't that exact price the only real reason to play?**
+
+---
+
+## The Other Way to Read Reality
+
+Baskaboo does not discover new pieces of the world. Science already does that.  
+Baskaboo rearranges the pieces we already have — and something completely new appears, without adding a single thing.  
+If we want to see what created us, we do not need to hunt for new facts. We only need to read what is already in front of us the other way around.
+Use the elements of reality according to the simulation’s own manual, and they run the simulation.  
+Use the exact same elements in reverse — against the manual — and they reveal the Player, and how the simulation was built.  
+That is what the **[Magic Match Table](./04_MAGIC_MATCH_TABLE/)** maps.  
+
+Science, philosophy, psychology, religion, mythology, business, and everyday knowledge read the world horizontally — one field at a time, inside the simulation’s rules.  
+Baskaboo reads it vertically — lining up the pieces by how they behave, until the scattered fragments click back into one code.  
+
+Nothing is added. Everything simplifies.  
+And equations that once belonged to the simulation begin to read like the recipe of the Source.  
 
 ---
 

@@ -248,7 +248,7 @@ Explore the full [Baskaboo GitHub organization](https://github.com/Baskaboo).
 Baskaboo was born in Methoni, Greece, a place where civilizations, cultures and ideas have intersected for centuries.
 
 
-<img width="1984" height="1116" alt="Baskaboo in Methoni low 2" src="https://github.com/user-attachments/assets/343f8973-2f66-42ef-bc49-2282be86c507" />
+![Pits, Mits, Klop and Laram — A Story About the Universe, by Nikos Markopoulos, creator of Baskaboo. The book rests on the ancient stone causeway leading to the Bourtzi fortress of Methoni, Greece, surrounded by sea mist and golden sunlight. Its cover depicts the four one-eyed characters representing the Four Voices of Baskaboo: desire, understanding, relation, and memory. A philosophical exploration of reality, consciousness, identity, and the generative architecture of the universe.](assets/Pits-Mits-Klop-Laram.png)
 
 ---
 

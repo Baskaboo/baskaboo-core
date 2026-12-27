@@ -1,9 +1,6 @@
 # Baskaboo — The Code Is Inside
 
 
-<img width="1254" height="1254" alt="The best place to hide the code of a world is inside the one who is searching for it -2" src="https://github.com/user-attachments/assets/cc27f188-811f-4741-8b23-7eb3f2f224ed" />
-
-
 ![The best place to hide the code of a world is inside the one who is searching for it. — Baskaboo. A philosophical reflection on self-discovery and the hidden architecture of reality.](assets/The-Hidden-Code.png)
 
 ---
@@ -108,6 +105,8 @@ What mathematics describes as a remainder, Baskaboo investigates as the origin o
 ---
 
 <img width="1024" height="1536" alt="The Baskaboo Mechanism" src="https://github.com/user-attachments/assets/b7e248c8-664f-4659-8f3e-d055c3e62af4" />
+
+
 
 ---
 

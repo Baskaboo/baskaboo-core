@@ -104,9 +104,7 @@ What mathematics describes as a remainder, Baskaboo investigates as the origin o
 
 ---
 
-<img width="1024" height="1536" alt="The Baskaboo Mechanism" src="https://github.com/user-attachments/assets/b7e248c8-664f-4659-8f3e-d055c3e62af4" />
-
-
+![The Baskaboo Mechanism — φ represents the governing generative principle. The Four Voices organize its proposed architecture into four phases: Pits (Want, subtraction), Mits (Must, addition), Klop (Live, multiplication), and Laram (Return, division). The FSFR cycle — Flip, Square, Flipback, Root — describes the proposed transformations between these phases. The Magic Match Table maps the mechanism across different domains.](assets/The-Baskaboo-Mechanism.png)
 
 ---
 
@@ -162,7 +160,7 @@ This approach generates intriguing hypotheses, including the emergence of Time w
 
 ---
 
-<img width="1372" height="1088" alt="Baskaboo-Three-Worlds-Comic" src="https://github.com/user-attachments/assets/24076280-7ca1-4428-9fd6-0924cb322f84" />
+![As Above, So Below — the flow of φ through the three worlds of Baskaboo, based on the relation φ² = φ + 1. The Four Voices — Pits, Mits, Klop and Laram — represent corresponding organizational roles across the Quantum, Atomic and Classical levels. The proposed architecture explores how the same generative principle may operate across different scales of reality.](assets/As-Above-So-Below.gif)
 
 ---
 

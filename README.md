@@ -36,6 +36,17 @@ And equations that once belonged to the simulation begin to read like the recipe
 
 ---
 
+### Baskaboo launches: Reading Backwards, Testing Forwards
+*"I discover my way. I prove it in yours."*
+
+Science does not test ideas like Baskaboo. It files them as unscientific before it reads them, and few labs will spend time or money on a theory that comes from outside their walls. So Baskaboo will do it itself.
+
+Until now, turning an idea into an experiment needed a team of scientists: one to turn it into a prediction that could fail, one to write the code, one to find and clean the data, one to run the statistics and check the errors. Today AI can do that work, and the data is already public: maps of the sky, catalogues of exploding stars, the measurements of decades of experiments. The reading stays Baskaboo's: backwards, by behavior. The testing follows science's rules to the letter. The prediction, and what would count as failure, are written before the data is opened. They are published with a date and a permanent identifier (a DOI). The result is published whatever it is, even if it proves Baskaboo wrong.
+
+Baskaboo has one more feature. It is holistic: its pieces are one code, so its predictions stand or fall together. One confirmed prediction gives weight to all the others. One failed prediction puts all of them in question. Baskaboo bets everything on every test.
+
+---
+
 ## Where Is the Code Hidden?
 
 Science and technology extend the senses — telescopes outward, microscopes and accelerators inward. But they remain within the world of sensory experience: the world of forms, of measurements, of the rendered frame.
